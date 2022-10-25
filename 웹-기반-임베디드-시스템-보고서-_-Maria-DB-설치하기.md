@@ -32,3 +32,7 @@ CREATE user '계정명'@'%' IDENTIFIED BY '[패스워드]'; 를 쳐준다. 나�
 ![사용](https://user-images.githubusercontent.com/114054957/197680537-6eba7f3d-5bb5-41f0-8f1c-30b77405e885.JPG)
 새로운 DB를 만들어줄려는데 명령이 안먹는다. 원인이 뭐지....? 흐음.....
 
+![사용](https://user-images.githubusercontent.com/114054957/197680836-9b8ecfec-b077-463c-800b-a1b59994bdef.JPG)
+
+그렇다고 한다. 좀 더 찾아봐야겠다.
+
